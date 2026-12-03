@@ -1,0 +1,120 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Nunito+Sans:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&family=Roboto:wght@400;500;700&display=swap");
+
+@import "tailwindcss";
+
+/* =========================================
+   DEFAULT THEME VARIABLES
+========================================= */
+
+:root {
+  /* PLATFORM THEME */
+  --platform-primary: #70b8ae;
+  --platform-secondary: #35485e;
+  --platform-accent: #f2bd4b;
+
+  --platform-background: #fcfaf5;
+  --platform-surface: #ffffff;
+  --platform-text: #35485e;
+  --platform-muted: #84909e;
+  --platform-border: #e8eae7;
+
+  --platform-font: "Nunito Sans", sans-serif;
+
+  /* TENANT THEME */
+  --tenant-primary: #70b8ae;
+  --tenant-secondary: #35485e;
+  --tenant-accent: #f2bd4b;
+
+  --tenant-background: #fcfaf5;
+  --tenant-surface: #ffffff;
+  --tenant-text: #35485e;
+  --tenant-muted: #84909e;
+  --tenant-border: #e8eae7;
+
+  --tenant-font: "Nunito Sans", sans-serif;
+}
+
+/* =========================================
+   TAILWIND CSS V4 THEME
+========================================= */
+
+@theme inline {
+  /* PLATFORM */
+  --color-platform-primary: var(--platform-primary);
+  --color-platform-secondary: var(--platform-secondary);
+  --color-platform-accent: var(--platform-accent);
+
+  --color-platform-background: var(--platform-background);
+  --color-platform-surface: var(--platform-surface);
+  --color-platform-text: var(--platform-text);
+  --color-platform-muted: var(--platform-muted);
+  --color-platform-border: var(--platform-border);
+
+  --font-platform: var(--platform-font);
+
+  /* TENANT */
+  --color-primary: var(--tenant-primary);
+  --color-secondary: var(--tenant-secondary);
+  --color-accent: var(--tenant-accent);
+
+  --color-background: var(--tenant-background);
+  --color-surface: var(--tenant-surface);
+  --color-text: var(--tenant-text);
+  --color-muted: var(--tenant-muted);
+  --color-border: var(--tenant-border);
+
+  --font-sans: var(--tenant-font);
+}
+
+/* =========================================
+   GLOBAL STYLES
+========================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--tenant-font);
+  background: var(--tenant-background);
+  color: var(--tenant-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================================
+   PLATFORM AUTH THEME
+========================================= */
+
+.platform-auth {
+  font-family: var(--platform-font);
+  background: var(--platform-background);
+  color: var(--platform-text);
+
+  --color-primary: var(--platform-primary);
+  --color-secondary: var(--platform-secondary);
+  --color-accent: var(--platform-accent);
+
+  --color-background: var(--platform-background);
+  --color-surface: var(--platform-surface);
+  --color-text: var(--platform-text);
+  --color-muted: var(--platform-muted);
+  --color-border: var(--platform-border);
+}
